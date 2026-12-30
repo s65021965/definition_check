@@ -1,0 +1,9 @@
+order_id,customer,order_date,amount,cost,status
+1,Asha,2026-10-05,1000,900,delivered
+2,Ravi,2026-10-20,600,300,delivered
+3,Asha,2026-11-02,1500,1400,returned
+4,Meena,2026-11-10,800,350,delivered
+5,Ravi,2026-11-15,700,400,delivered
+6,Kabir,2026-11-30,2000,1900,cancelled
+7,Meena,2026-12-03,500,200,delivered
+8,Ravi,2026-12-18,400,250,delivered
